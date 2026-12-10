@@ -150,8 +150,15 @@
     .menu a:not(.btn):hover { color: var(--azul); }
     .menu .btn { padding: .6rem 1.3rem; font-size: .96rem; }
 
+    /* ---------- Barra de redes ---------- */
+    .redes-barra { display: flex; justify-content: center; gap: .75rem; padding-top: 1.1rem; }
+    .redes-barra a { display: inline-grid; place-items: center; width: 3rem; height: 3rem; border: 1.5px solid var(--linea); border-radius: 50%; color: var(--noche); transition: color .2s, border-color .2s; }
+    .redes-barra a:hover, .redes-barra a:focus-visible { color: var(--azul); border-color: var(--azul); }
+    .redes-barra .ico { width: 1.4rem; height: 1.4rem; }
+
     /* ---------- Inicio ---------- */
     .inicio { padding-block: 4rem 5.5rem; }
+    .redes-barra + .inicio { padding-top: 2.5rem; }
     .inicio__grid { display: grid; grid-template-columns: 1.2fr .8fr; gap: 4.5rem; align-items: center; }
 
     .inicio h1 {
@@ -385,6 +392,7 @@
       .menu a:not(.btn) { display: none; }
       .marca img { height: 50px; }
       .inicio { padding-block: 2.25rem 4rem; }
+      .redes-barra + .inicio { padding-top: 1.5rem; }
       .inicio__grid { grid-template-columns: 1fr; text-align: center; }
       .inicio__sub, .declaracion { margin-inline: auto; }
       .declaracion { text-align: left; }
@@ -428,6 +436,22 @@
 
   <main id="contenido">
 
+    <!-- ================= REDES (barra superior) ================= -->
+    <nav class="wrap redes-barra" aria-label="Mis redes sociales">
+      <a href="https://www.instagram.com/psico.logia.co/" target="_blank" rel="noopener" aria-label="Instagram de psico.logia.co" title="Instagram">
+        <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r=".6" fill="currentColor"/></svg>
+      </a>
+      <a href="https://www.tiktok.com/@psico.logia" target="_blank" rel="noopener" aria-label="TikTok de psico.logia.co" title="TikTok">
+        <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3v11.5a3.5 3.5 0 1 1-3.5-3.5"/><path d="M14 3c.4 2.6 2.2 4.4 5 4.6"/></svg>
+      </a>
+      <a href="https://www.youtube.com/@psico-logia" target="_blank" rel="noopener" aria-label="YouTube de psico.logia.co" title="YouTube">
+        <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="5.5" width="19" height="13" rx="4"/><path d="M10.2 9.4v5.2l4.4-2.6z" fill="currentColor"/></svg>
+      </a>
+      <a href="https://www.facebook.com/Psico.logia.david/" target="_blank" rel="noopener" aria-label="Facebook de psico.logia.co" title="Facebook">
+        <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15.5 3.5h-2.2A3.3 3.3 0 0 0 10 6.8v2.7H7.5v3H10v8h3v-8h2.4l.6-3H13V7.3c0-.5.4-.8.8-.8h1.7z"/></svg>
+      </a>
+    </nav>
+
     <!-- ================= INICIO ================= -->
     <section class="wrap inicio">
       <div class="inicio__grid">
@@ -453,7 +477,7 @@
             <li class="prueba__ig">
               <a href="https://www.instagram.com/psico.logia.co/" target="_blank" rel="noopener">
                 <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r=".6" fill="currentColor"/></svg>
-                Más de 75 mil me siguen en Instagram
+                @psico.logia.co en Instagram
               </a>
             </li>
           </ul>
@@ -632,9 +656,6 @@
               <p class="perfil__nombre">@psico.logia.co</p>
               <p class="perfil__rol">Psicólogo clínico, especialista en ACT</p>
             </div>
-          </div>
-          <div class="perfil__cifras">
-            <div><b>75 mil</b><span>personas me siguen</span></div>
           </div>
           <a class="btn btn--borde btn--lleno" href="https://www.instagram.com/psico.logia.co/" target="_blank" rel="noopener">
             <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r=".6" fill="currentColor"/></svg>
