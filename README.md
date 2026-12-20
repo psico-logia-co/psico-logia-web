@@ -10,11 +10,11 @@ Al final de `index.html` está el bloque `CONFIG`:
 
 | Ajuste | Qué hace |
 |---|---|
-| `suscripcionURL` | Enlace de pago o inscripción. Si queda vacío, todos los botones "Quiero suscribirme" llevan al formulario de correo de la misma página. |
-| `precio` | Texto del precio, por ejemplo `'$49.900 COP al mes'`. Si queda vacío, la tarjeta de la suscripción dice que el valor se envía por correo. |
+| `suscripcionURL` | Enlace de pago o inscripción. Si queda vacío, todos los botones "Avísame cuando abra" llevan al formulario de correo de la misma página. |
+| `precio` | Texto del precio, hoy `'19.900 COP al mes'`. Si queda vacío, la tarjeta de la suscripción dice que el valor se envía por correo. |
 | `mensajeURL` | Enlace al mensaje directo para agendar consulta (por defecto, Instagram). |
 
-Otros textos que conviene revisar cuando cambien: la respuesta a "¿Tiene costo?" en las preguntas frecuentes (busca `EDITAR`) y la cifra de seguidores en el inicio y en la sección de redes.
+Otros textos que conviene revisar cuando cambien: la respuesta a "¿Tiene costo?" en las preguntas frecuentes (busca `EDITAR`) y la etiqueta "Abre en enero" de la tarjeta, que se cambia el día del lanzamiento.
 
 ## Estructura
 

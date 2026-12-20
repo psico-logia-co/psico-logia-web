@@ -3,17 +3,17 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>psico.logia.co | Material en ACT para practicar entre sesiones, por David Patiño</title>
+  <title>psico.logia.co | «Deja de luchar», un programa de práctica en ACT, por David Patiño</title>
 
   <!-- SEO + vista previa al compartir en WhatsApp / Instagram -->
-  <meta name="description" content="Suscripción con entrenamientos breves, ejercicios y hojas de trabajo en Terapia de Aceptación y Compromiso (ACT). Complementa la terapia, no la reemplaza. Por David Patiño, psicólogo clínico.">
+  <meta name="description" content="No todo lo que duele es un trastorno, y lo que duele se lleva entre varios. «Deja de luchar», un programa de práctica en ACT que complementa la terapia. Por David Patiño, psicólogo clínico.">
   <meta name="theme-color" content="#0047B3">
   <link rel="canonical" href="https://psico-logia.co/">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="es_CO">
   <meta property="og:url" content="https://psico-logia.co/">
-  <meta property="og:title" content="psico.logia.co · Un complemento a la terapia, no un reemplazo">
-  <meta property="og:description" content="Entrenamientos breves, ejercicios y hojas de trabajo en ACT para practicar entre sesiones y entender mejor tu mente.">
+  <meta property="og:title" content="psico.logia.co · Lo que duele se lleva entre varios">
+  <meta property="og:description" content="«Deja de luchar»: una bienvenida y seis módulos de práctica en ACT para quitarle la pausa a tu vida. Complementa la terapia, no la reemplaza.">
   <meta property="og:image" content="https://psico-logia.co/assets/og-image.jpg">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" type="image/png" href="assets/favicon.png">
@@ -223,9 +223,9 @@
     .lista--no li::before { content: "×"; background: var(--azul-niebla); color: var(--noche); font-size: 1rem; }
     .lista-bloque + .lista-bloque { margin-top: 3rem; }
 
-    /* ---------- Programa: una secuencia real de cuatro etapas ---------- */
+    /* ---------- Programa: una secuencia real de seis módulos ---------- */
     .programa__cabeza { max-width: 40rem; margin-bottom: 3.5rem; }
-    .etapas { --sep: 2.5rem; list-style: none; display: grid; grid-template-columns: repeat(4, 1fr); gap: var(--sep); }
+    .etapas { --sep: 2.5rem; list-style: none; display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--sep); row-gap: 3.25rem; }
     .etapa { position: relative; }
     .etapa__n {
       width: 56px; height: 56px; border-radius: 50%; background: var(--azul); color: var(--blanco);
@@ -236,6 +236,7 @@
       content: ""; position: absolute; top: 27px; left: 68px;
       width: calc(100% + var(--sep) - 80px); height: 2px; background: var(--azul-claro);
     }
+    @media (min-width: 961px) { .etapa:nth-child(3)::after { display: none; } }
     .etapa h3 { font-size: 1.28rem; line-height: 1.2; margin-bottom: .55rem; }
     .etapa p { font-size: .98rem; color: var(--suave); line-height: 1.65; }
 
@@ -375,7 +376,7 @@
       .para, .preguntas, .redes, .sub__grid { grid-template-columns: 1fr; gap: 2.5rem; }
       .para__cabeza, .preguntas__cabeza { position: static; }
       .etapas { grid-template-columns: repeat(2, 1fr); row-gap: 3rem; }
-      .etapa:nth-child(2)::after { display: none; }
+      .etapa:nth-child(even)::after { display: none; }
       .sobre { grid-template-columns: 1fr; text-align: center; gap: 2rem; justify-items: center; }
       .sobre__foto { width: 220px; }
       .sobre p { margin-inline: auto; }
@@ -406,7 +407,7 @@
       .etapas { grid-template-columns: 1fr; row-gap: 2.25rem; }
       .etapa { display: grid; grid-template-columns: 56px 1fr; column-gap: 1.25rem; }
       .etapa__n { grid-row: span 2; margin-bottom: 0; }
-      .etapa:not(:last-child)::after, .etapa:nth-child(2)::after {
+      .etapa:not(:last-child)::after, .etapa:nth-child(even):not(:last-child)::after {
         display: block; top: 62px; left: 27px; width: 2px; height: calc(100% + 2.25rem - 68px);
       }
       .plan { padding: 1.75rem 1.4rem; }
@@ -429,7 +430,7 @@
         <a href="#sobre-mi">Sobre mí</a>
         <a href="#redes">Redes</a>
         <a href="#preguntas">Preguntas</a>
-        <a href="#registro" class="btn" data-suscribir>Suscribirme</a>
+        <a href="#registro" class="btn" data-suscribir>Avísame</a>
       </nav>
     </div>
   </header>
@@ -458,17 +459,17 @@
         <div class="inicio__texto">
           <h1>Deja de tener tu vida en pausa por pelear contra tu mente.</h1>
           <p class="inicio__sub">
-            Entrenamientos breves, ejercicios y hojas de trabajo en Terapia de Aceptación y Compromiso (ACT) para practicar entre sesiones y entender cómo funciona tu cabeza. Sin frases motivacionales ni positividad tóxica.
+            Escribes el mensaje, lo borras, respondes «todo bien» y te acuestas con la conversación entera en la cabeza. «Deja de luchar» es un programa para practicar otra cosa: volver a lo que te importa mientras eso sigue ahí.
           </p>
 
           <div class="declaracion">
-            <strong>Un complemento a la terapia, no un reemplazo.</strong>
-            <p>Si ya estás en proceso conmigo, aquí encuentras material extra para practicar entre sesiones. Si no, es una puerta de entrada para entender mejor tu mente con herramientas de ACT.</p>
+            <strong>No todo lo que duele es un trastorno. Y lo que duele se lleva entre varios.</strong>
+            <p>El programa complementa la terapia, no la reemplaza. Si ya estás en proceso conmigo, te sirve para practicar entre sesiones. Si no, es una forma de empezar.</p>
           </div>
 
           <div class="acciones" id="acciones-inicio">
-            <a href="#registro" class="btn" data-suscribir>Quiero suscribirme</a>
-            <a href="#programa" class="enlace">Ver cómo funciona</a>
+            <a href="#registro" class="btn" data-suscribir>Avísame cuando abra</a>
+            <a href="#programa" class="enlace">Ver los módulos</a>
           </div>
 
           <ul class="prueba">
@@ -501,17 +502,17 @@
       <div class="wrap para">
         <div class="para__cabeza">
           <h2 class="titulo">¿Es para ti?</h2>
-          <p class="bajada">Lo pensé para dos tipos de personas: quienes ya están en proceso terapéutico conmigo y quienes quieren empezar a entender su mente con herramientas de ACT.</p>
+          <p class="bajada">Para quien cumple con todo, dice que está bien y lleva meses con algo en pausa.</p>
         </div>
         <div>
           <div class="lista-bloque">
             <h3 class="lista-titulo">Es para ti si</h3>
             <ul class="lista lista--si">
-              <li>Estás en proceso conmigo y quieres material para practicar y profundizar entre sesiones.</li>
-              <li>Le das vueltas a lo mismo una y otra vez y sientes que tu cabeza no descansa.</li>
-              <li>La ansiedad o el miedo te hacen evitar cosas que sí te importan.</li>
-              <li>Estás atravesando una pérdida y no sabes cómo hacerle espacio.</li>
-              <li>Quieres herramientas concretas, no solo teoría.</li>
+              <li>A las once y media de la noche sigues repasando la conversación de la mañana.</li>
+              <li>Dejaste planes, personas o conversaciones en pausa hasta que se te pase.</li>
+              <li>Estás atravesando una ruptura o una pérdida y la llevas casi a solas.</li>
+              <li>Ya estás en proceso conmigo y quieres practicar entre sesiones.</li>
+              <li>Quieres practicar de verdad, además de entender la teoría.</li>
             </ul>
           </div>
           <div class="lista-bloque">
@@ -531,37 +532,51 @@
     <section class="s" id="programa">
       <div class="wrap">
         <div class="programa__cabeza">
-          <h2 class="titulo">Lo que vas a practicar, en este orden</h2>
-          <p class="bajada">Desde el primer día pasas de la teoría a la práctica, con documentos descargables, autorregistros y herramientas que aplicas a tu propio caso.</p>
+          <h2 class="titulo">«Deja de luchar», módulo por módulo</h2>
+          <p class="bajada">Empiezas con una bienvenida y sigues con seis módulos, uno por semana. Cada uno trae videos cortos, una hoja, un audio y un reto que termina con la misma pregunta: ¿con quién lo haces?</p>
         </div>
 
         <ol class="etapas">
           <li class="etapa">
             <div class="etapa__n" aria-hidden="true">1</div>
             <div>
-              <h3><span class="oculto">Etapa 1: </span>Desenganchar tu mente</h3>
-              <p>Herramientas prácticas para frenar la rumiación y el sobrepensamiento sin desgastarte intentando suprimir lo que piensas.</p>
+              <h3><span class="oculto">Módulo 1: </span>Lo que te cuesta la lucha</h3>
+              <p>Qué haces para no sentir, cuánto te alivia hoy y qué te ha ido quitando.</p>
             </div>
           </li>
           <li class="etapa">
             <div class="etapa__n" aria-hidden="true">2</div>
             <div>
-              <h3><span class="oculto">Etapa 2: </span>Soltar la lucha emocional</h3>
-              <p>Aprende a abrirle espacio a la ansiedad, el miedo o el dolor emocional sin que te desborden ni paralicen tu día.</p>
+              <h3><span class="oculto">Módulo 2: </span>Lo que te importa</h3>
+              <p>Una o dos direcciones que le den sentido a la práctica, aunque la ansiedad siga ahí.</p>
             </div>
           </li>
           <li class="etapa">
             <div class="etapa__n" aria-hidden="true">3</div>
             <div>
-              <h3><span class="oculto">Etapa 3: </span>Salir del piloto automático</h3>
-              <p>Ejercicios breves de anclaje al presente para recuperar el foco cuando tu mente intenta llevarte al pasado o al futuro.</p>
+              <h3><span class="oculto">Módulo 3: </span>Desengancharte de la mente</h3>
+              <p>Ver un pensamiento como pensamiento y elegir qué hacer con él.</p>
             </div>
           </li>
           <li class="etapa">
             <div class="etapa__n" aria-hidden="true">4</div>
             <div>
-              <h3><span class="oculto">Etapa 4: </span>Brújula y plan de acción</h3>
-              <p>Clarifica qué es lo que realmente te importa hoy y construye acciones concretas hacia la vida que quieres dirigir.</p>
+              <h3><span class="oculto">Módulo 4: </span>Hacerle espacio a lo que sientes</h3>
+              <p>Dejar de pelear con lo que ya está, cuando el paso que quieres dar lo vale.</p>
+            </div>
+          </li>
+          <li class="etapa">
+            <div class="etapa__n" aria-hidden="true">5</div>
+            <div>
+              <h3><span class="oculto">Módulo 5: </span>El presente y el que observa</h3>
+              <p>Volver a donde estás y a con quién estás, las veces que haga falta.</p>
+            </div>
+          </li>
+          <li class="etapa">
+            <div class="etapa__n" aria-hidden="true">6</div>
+            <div>
+              <h3><span class="oculto">Módulo 6: </span>Pasos con dirección</h3>
+              <p>Acciones pequeñas, qué hacer cuando te sales del camino y con quién sigues.</p>
             </div>
           </li>
         </ol>
@@ -573,25 +588,25 @@
       <div class="wrap">
         <div class="sub__grid">
           <div>
-            <h2 class="titulo">La suscripción a psico.logia.co</h2>
-            <p class="sub__lead">Es el material que me gustaría que cada persona tuviera a mano para practicar ACT en su día a día, organizado en las cuatro etapas del programa.</p>
+            <h2 class="titulo">Qué recibes cuando entras</h2>
+            <p class="sub__lead">No te prometo que se te quite. Vas a practicar cómo quitarle la pausa a tu vida mientras eso sigue ahí. Funciona como suscripción en mi Instagram.</p>
             <ul class="incluye">
-              <li>Videos breves para cada etapa del programa.</li>
-              <li>Ejercicios experienciales que haces en pocos minutos.</li>
-              <li>Hojas de trabajo en PDF para descargar.</li>
-              <li>Autorregistros para ver tus propios patrones.</li>
-              <li>Episodios nuevos, y te aviso por correo cuando salen.</li>
+              <li>Tres o cuatro videos cortos por módulo.</li>
+              <li>Hojas de trabajo en PDF y audios de práctica de cinco a ocho minutos.</li>
+              <li>Un reto pequeño cada semana, para hacer con alguien o contárselo a alguien.</li>
+              <li>Un live al mes para suscriptores.</li>
+              <li>Respuesta a tus dudas sobre los ejercicios en menos de 24 horas.</li>
             </ul>
           </div>
 
           <aside class="plan" aria-label="Suscripción">
-            <span class="plan__etiqueta">Acceso completo</span>
-            <h3>Zona de suscriptores</h3>
+            <span class="plan__etiqueta">Abre en enero</span>
+            <h3>«Deja de luchar»</h3>
             <!-- El precio se muestra solo si lo escribes en CONFIG.precio (al final de este archivo) -->
             <p class="plan__precio" data-con-precio hidden><span data-precio></span></p>
             <p class="plan__sin-precio" data-sin-precio>Déjame tu correo y te envío el valor y el enlace de acceso.</p>
-            <a href="#registro" class="btn btn--lleno" data-suscribir>Quiero suscribirme</a>
-            <p class="plan__nota">Complementa tu terapia. Si ya estás en proceso conmigo, lo usamos juntos en consulta.</p>
+            <a href="#registro" class="btn btn--lleno" data-suscribir>Avísame cuando abra</a>
+            <p class="plan__nota">Para mayores de 18 años. Si ya estás en proceso conmigo, háblame antes de suscribirte.</p>
           </aside>
         </div>
 
@@ -603,13 +618,13 @@
           </li>
           <li class="paso">
             <span class="paso__n" aria-hidden="true">2</span>
-            <h3>Recibes el enlace de acceso</h3>
-            <p>Te lo envío directamente a tu bandeja de entrada.</p>
+            <h3>Te aviso cuando abra</h3>
+            <p>Un correo con el enlace para entrar desde Instagram.</p>
           </li>
           <li class="paso">
             <span class="paso__n" aria-hidden="true">3</span>
             <h3>Practicas unos minutos al día</h3>
-            <p>A tu ritmo, sin reorganizar tu agenda.</p>
+            <p>A tu ritmo, y ojalá con alguien que sepa que estás en esto.</p>
           </li>
         </ol>
       </div>
@@ -625,7 +640,7 @@
           <h2 class="titulo">Hola, soy David, psicólogo clínico.</h2>
           <p>Trabajo con terapias de tercera generación, en especial con ACT, y acompaño a personas que sienten que la ansiedad, el sobrepensamiento o una pérdida les tienen la vida en pausa.</p>
           <p>Me interesa que entiendas por qué haces lo que haces y qué puedes hacer distinto, con ejemplos cotidianos y desde la evidencia. <strong>Aquí no vas a encontrar rituales ni promesas de transformación.</strong></p>
-          <p>Creé este espacio como una extensión de mi forma de trabajar: no reemplaza la consulta, la complementa.</p>
+          <p>En Sonsón hicimos una caminata para corazones rotos. Vi a la gente llegar con alguien que la acompañó a moverse, y conocerse por las historias que se iban contando. De ahí viene la pregunta que vas a encontrar en todo lo que hago: <strong>¿con quién lo estás llevando?</strong></p>
           <ul class="formacion">
             <li>Psicólogo de la Universidad de Antioquia.</li>
             <li>Máster en Terapias de Tercera Generación, Universidad de Almería (España).</li>
@@ -642,9 +657,9 @@
           <h2 class="titulo">Empieza por mi contenido en redes</h2>
           <p class="bajada">Si todavía no sabes si esto es para ti, conóceme por lo que comparto. Publico reels, carruseles e historias sobre:</p>
           <ul class="temas">
-            <li><strong>Relaciones.</strong> <span>Qué hacemos con los demás, para qué lo hacemos y cómo elegir distinto.</span></li>
-            <li><strong>Emociones y ACT.</strong> <span>Herramientas cortas para relacionarte distinto con lo que sientes.</span></li>
-            <li><strong>La psicología frente a las redes y la terapia.</strong> <span>Qué tiene respaldo y qué no.</span></li>
+            <li><strong>Relaciones.</strong> <span>Cómo nos acompañamos cuando algo duele, en la pareja, la familia y la amistad.</span></li>
+            <li><strong>Emociones y ACT.</strong> <span>Escenas de todos los días y una práctica para hoy.</span></li>
+            <li><strong>Te lo dice un psicólogo.</strong> <span>Por qué no todo lo que duele necesita un diagnóstico, y cuándo sí hace falta ayuda.</span></li>
           </ul>
           <a class="btn" href="https://www.instagram.com/psico.logia.co/" target="_blank" rel="noopener">Seguirme en Instagram</a>
         </div>
@@ -671,7 +686,7 @@
         <div class="consulta">
           <div>
             <h2>¿Prefieres trabajar uno a uno?</h2>
-            <p>Además de la suscripción, atiendo consulta psicológica online. Acompaño ansiedad, estrés, culpa, soledad, separaciones, transiciones vitales y dificultades con el sueño o con el sentido de vida. La suscripción también sirve si no estás en consulta conmigo.</p>
+            <p>No hace falta estar enfermo para venir. Basta con que pese y quieras hacer algo con eso. Atiendo consulta psicológica online. Acompaño ansiedad, estrés, culpa, soledad, separaciones, transiciones vitales y dificultades con el sueño o con el sentido de vida. La suscripción también sirve si no estás en consulta conmigo.</p>
           </div>
           <div class="consulta__acciones">
             <a class="btn" href="https://ig.me/m/psico.logia.co" target="_blank" rel="noopener" data-mensaje>Escríbeme por Instagram</a>
@@ -693,8 +708,12 @@
             <p>No, y no busca hacerlo. Es material complementario: psicoeducación y entrenamiento en habilidades para practicar entre sesiones y entender un poco más tu mente. Si estás en proceso conmigo, lo usamos como apoyo de lo que trabajamos en consulta. Si no estás en terapia y lo que vives te está afectando de forma importante, te recomiendo buscar acompañamiento profesional.</p>
           </details>
           <details>
+            <summary>¿Cómo sé si lo mío es normal o si necesito ayuda?</summary>
+            <p>Por una página web no te lo puedo decir, pero sí darte una guía. Muchas veces lo que duele es parte de la vida: una ruptura, un duelo, un año difícil. Busca ayuda profesional si dura semanas, si ya no te deja hacer tu vida o si sientes que estás en peligro. Pedirla no significa que algo esté mal en ti.</p>
+          </details>
+          <details>
             <summary>¿Qué incluye la suscripción?</summary>
-            <p>Videos breves, ejercicios experienciales, hojas de trabajo en PDF y autorregistros, organizados en cuatro etapas. Cuando publico episodios nuevos, te aviso por correo.</p>
+            <p>Una bienvenida y seis módulos, uno por semana, con videos cortos, hojas de trabajo en PDF, audios de práctica y un reto. También un live al mes y respuesta a tus dudas sobre los ejercicios.</p>
           </details>
           <details>
             <summary>Ya estoy en terapia contigo, ¿cómo lo uso?</summary>
@@ -710,12 +729,12 @@
           </details>
           <details>
             <summary>¿Cuánto tiempo necesito al día?</summary>
-            <p>Los entrenamientos son breves, pensados para que practiques unos minutos al día sin tener que reorganizar tu agenda.</p>
+            <p>Unos minutos al día. Suele servir más practicar poco y seguido que mucho de una vez.</p>
           </details>
           <details>
             <summary>¿Tiene costo?</summary>
             <!-- EDITAR: escribe aquí el precio o si hay una parte gratuita -->
-            <p>Al dejar tu correo recibes acceso a los recursos gratuitos y toda la información sobre la suscripción.</p>
+            <p>Sí: 19.900 COP al mes, y se paga desde Instagram. Mi contenido en redes sigue siendo gratuito.</p>
           </details>
           <details>
             <summary>¿Cómo agendo una consulta individual?</summary>
@@ -730,8 +749,8 @@
       <div class="wrap">
         <div class="registro">
           <div class="registro__caja">
-            <h2 class="titulo">Quiero suscribirme</h2>
-            <p class="bajada">Déjame tu correo y te envío el enlace directo a la zona de suscriptores. También te aviso de nuevos episodios y te comparto herramientas complementarias en ACT.</p>
+            <h2 class="titulo">Te aviso cuando abra</h2>
+            <p class="bajada">Déjame tu correo y te escribo cuando «Deja de luchar» esté abierto, con el enlace para entrar.</p>
 
             <div class="formulario">
               <iframe
@@ -745,7 +764,7 @@
           </div>
 
           <aside class="cuidado" role="note">
-            <strong>Si estás en una crisis o sientes que no puedes mantenerte a salvo,</strong> este material no es el recurso adecuado en este momento. En Colombia puedes llamar a la Línea 192 opción 4 (nacional, Minsalud) o, en Medellín, a la Línea Amiga: 106 desde celular o (604) 444 44 48. En una emergencia, marca 123.
+            <strong>Si estás en una crisis o sientes que no puedes mantenerte a salvo,</strong> este material no es el recurso adecuado en este momento. En Colombia puedes llamar gratis a la Línea 106, las 24 horas, o en Medellín a la Línea Amiga, 604 444 4448. En una emergencia, marca 123. En otro país, llama a la línea de emergencias local.
           </aside>
         </div>
       </div>
@@ -772,20 +791,20 @@
 
   <!-- Barra fija de suscripción (solo móvil) -->
   <div class="barra" id="barra">
-    <a href="#registro" class="btn btn--lleno" data-suscribir>Quiero suscribirme</a>
+    <a href="#registro" class="btn btn--lleno" data-suscribir>Avísame cuando abra</a>
   </div>
 
   <script>
     (() => {
       /* ===== AJUSTES QUE PUEDES EDITAR =====
          suscripcionURL: enlace de pago o de inscripción. Si lo dejas vacío, todos los botones
-                         "Quiero suscribirme" llevan al formulario de correo de esta misma página.
-         precio:         texto del precio, por ejemplo '$49.900 COP al mes'. Si lo dejas vacío, la tarjeta
+                         "Avísame cuando abra" llevan al formulario de correo de esta misma página.
+         precio:         texto del precio, por ejemplo '19.900 COP al mes'. Si lo dejas vacío, la tarjeta
                          de la suscripción muestra que enviarás el valor por correo.
          mensajeURL:     enlace al mensaje directo para agendar consulta.                              */
       const CONFIG = {
         suscripcionURL: '',
-        precio: '',
+        precio: '19.900 COP al mes',
         mensajeURL: 'https://ig.me/m/psico.logia.co'
       };
 
