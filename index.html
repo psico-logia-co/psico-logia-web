@@ -307,6 +307,8 @@
     .consulta { display: grid; grid-template-columns: 1fr auto; gap: 3rem; align-items: center; padding: 3rem 3.2rem; border: 2px solid var(--linea); border-radius: 32px; background: var(--blanco); }
     .consulta h2 { font-size: clamp(1.6rem, 3vw, 2.15rem); line-height: 1.15; margin-bottom: .8rem; }
     .consulta p { color: var(--suave); max-width: 40rem; }
+    .consulta__detalle { margin-top: 1.5rem; padding-top: 1.4rem; border-top: 2px solid var(--linea); }
+    .consulta__detalle h3 { font-size: 1.2rem; line-height: 1.3; margin-bottom: .5rem; }
     .consulta__acciones { display: grid; gap: .9rem; justify-items: start; }
 
     /* ---------- Preguntas ---------- */
@@ -687,9 +689,13 @@
           <div>
             <h2>¿Prefieres trabajar uno a uno?</h2>
             <p>No hace falta estar enfermo para venir. Basta con que pese y quieras hacer algo con eso. Atiendo consulta psicológica online. Acompaño ansiedad, estrés, culpa, soledad, separaciones, transiciones vitales y dificultades con el sueño o con el sentido de vida. La suscripción también sirve si no estás en consulta conmigo.</p>
+            <div class="consulta__detalle">
+              <h3>Primera consulta online: 90 minutos, 170.000 COP</h3>
+              <p>Me cuentas qué está pasando, revisamos qué has intentado y definimos juntos un primer paso. Al final decides si quieres continuar. Las siguientes sesiones duran 60 minutos y cuestan 130.000 COP.</p>
+            </div>
           </div>
           <div class="consulta__acciones">
-            <a class="btn" href="https://ig.me/m/psico.logia.co" target="_blank" rel="noopener" data-mensaje>Escríbeme por Instagram</a>
+            <a class="btn" href="https://wa.me/573007341125?text=Hola%2C%20David.%20Quiero%20agendar%20una%20primera%20consulta%20online.%20%C2%BFQu%C3%A9%20horarios%20tienes%3F" target="_blank" rel="noopener" data-mensaje>Agendar primera consulta</a>
           </div>
         </div>
       </div>
@@ -738,7 +744,7 @@
           </details>
           <details>
             <summary>¿Cómo agendo una consulta individual?</summary>
-            <p>Escríbeme por mensaje directo en <a href="https://ig.me/m/psico.logia.co" target="_blank" rel="noopener" class="enlace">Instagram</a> y coordinamos.</p>
+            <p>Escríbeme por <a href="https://wa.me/573007341125?text=Hola%2C%20David.%20Quiero%20agendar%20una%20primera%20consulta%20online.%20%C2%BFQu%C3%A9%20horarios%20tienes%3F" target="_blank" rel="noopener" class="enlace" data-mensaje>WhatsApp</a> y coordinamos el horario. La primera consulta online dura 90 minutos y cuesta 170.000 COP; las siguientes duran 60 minutos y cuestan 130.000 COP.</p>
           </details>
         </div>
       </div>
@@ -801,11 +807,11 @@
                          "Avísame cuando abra" llevan al formulario de correo de esta misma página.
          precio:         texto del precio, por ejemplo '19.900 COP al mes'. Si lo dejas vacío, la tarjeta
                          de la suscripción muestra que enviarás el valor por correo.
-         mensajeURL:     enlace al mensaje directo para agendar consulta.                              */
+         mensajeURL:     enlace de WhatsApp para agendar consulta.                              */
       const CONFIG = {
         suscripcionURL: '',
         precio: '19.900 COP al mes',
-        mensajeURL: 'https://ig.me/m/psico.logia.co'
+        mensajeURL: 'https://wa.me/573007341125?text=Hola%2C%20David.%20Quiero%20agendar%20una%20primera%20consulta%20online.%20%C2%BFQu%C3%A9%20horarios%20tienes%3F'
       };
 
       const todos = (s) => Array.from(document.querySelectorAll(s));
