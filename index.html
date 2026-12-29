@@ -671,7 +671,7 @@
             <div class="perfil__foto"><img src="assets/david.jpg" alt="" width="640" height="800" loading="lazy"></div>
             <div>
               <p class="perfil__nombre">@psico.logia.co</p>
-              <p class="perfil__rol">Psicólogo clínico, especialista en ACT</p>
+              <p class="perfil__rol">Psicólogo clínico, máster en Terapias de Tercera Generación</p>
             </div>
           </div>
           <a class="btn btn--borde btn--lleno" href="https://www.instagram.com/psico.logia.co/" target="_blank" rel="noopener">
@@ -695,7 +695,7 @@
             </div>
           </div>
           <div class="consulta__acciones">
-            <a class="btn" href="https://wa.me/573007341125?text=Hola%2C%20David.%20Quiero%20agendar%20una%20primera%20consulta%20online.%20%C2%BFQu%C3%A9%20horarios%20tienes%3F" target="_blank" rel="noopener" data-mensaje>Agendar primera consulta</a>
+            <a class="btn" href="https://wa.me/573007341125?text=Hola%2C%20David.%20Quiero%20agendar%20una%20primera%20consulta%20online.%20%C2%BFQu%C3%A9%20horarios%20tienes%3F%20(Ref%3A%20WEB-C)" target="_blank" rel="noopener" data-mensaje="C">Agendar primera consulta</a>
           </div>
         </div>
       </div>
@@ -744,7 +744,7 @@
           </details>
           <details>
             <summary>¿Cómo agendo una consulta individual?</summary>
-            <p>Escríbeme por <a href="https://wa.me/573007341125?text=Hola%2C%20David.%20Quiero%20agendar%20una%20primera%20consulta%20online.%20%C2%BFQu%C3%A9%20horarios%20tienes%3F" target="_blank" rel="noopener" class="enlace" data-mensaje>WhatsApp</a> y coordinamos el horario. La primera consulta online dura 90 minutos y cuesta 160.000 COP; las siguientes duran 60 minutos y cuestan 130.000 COP.</p>
+            <p>Escríbeme por <a href="https://wa.me/573007341125?text=Hola%2C%20David.%20Quiero%20agendar%20una%20primera%20consulta%20online.%20%C2%BFQu%C3%A9%20horarios%20tienes%3F%20(Ref%3A%20WEB-P)" target="_blank" rel="noopener" class="enlace" data-mensaje="P">WhatsApp</a> y coordinamos el horario. La primera consulta online dura 90 minutos y cuesta 160.000 COP; las siguientes duran 60 minutos y cuestan 130.000 COP.</p>
           </details>
         </div>
       </div>
@@ -766,7 +766,7 @@
                 Cargando formulario…
               </iframe>
             </div>
-            <p class="privacidad">Uso tus datos solo para enviarte el acceso y el contenido de psico.logia.co, conforme a la Ley 1581 de 2012. Puedes darte de baja cuando quieras.</p>
+            <p class="privacidad">Uso tus datos solo para enviarte el acceso y el contenido de psico.logia.co, conforme a la Ley 1581 de 2012. Puedes darte de baja cuando quieras. Lee la <a href="datos.html" target="_blank" rel="noopener">política de tratamiento de datos</a>.</p>
           </div>
 
           <aside class="cuidado" role="note">
@@ -787,6 +787,7 @@
         <a href="#redes">Redes</a>
         <a href="#preguntas">Preguntas</a>
         <a href="https://www.instagram.com/psico.logia.co/" target="_blank" rel="noopener">Instagram</a>
+        <a href="datos.html" target="_blank" rel="noopener">Datos personales</a>
       </nav>
       <div class="pie__texto">
         <p>David Patiño, psicólogo clínico</p>
@@ -807,11 +808,16 @@
                          "Avísame cuando abra" llevan al formulario de correo de esta misma página.
          precio:         texto del precio, por ejemplo '19.900 COP al mes'. Si lo dejas vacío, la tarjeta
                          de la suscripción muestra que enviarás el valor por correo.
-         mensajeURL:     enlace de WhatsApp para agendar consulta.                              */
+         whatsapp:       número con indicativo de país, sin espacios ni signos.
+         mensaje:        texto con el que se abre WhatsApp. Al final se añade el código de origen.
+         origenes:       de dónde viene la persona. El enlace que compartes lleva ?o= y una de estas
+                         claves, por ejemplo https://psico-logia.co/?o=ig (la lista está en el README). */
       const CONFIG = {
         suscripcionURL: '',
         precio: '19.900 COP al mes',
-        mensajeURL: 'https://wa.me/573007341125?text=Hola%2C%20David.%20Quiero%20agendar%20una%20primera%20consulta%20online.%20%C2%BFQu%C3%A9%20horarios%20tienes%3F'
+        whatsapp: '573007341125',
+        mensaje: 'Hola, David. Quiero agendar una primera consulta online. ¿Qué horarios tienes?',
+        origenes: { ig: 'IG', ih: 'IH', tt: 'TT', yt: 'YT', fb: 'FB', pa: 'PA', go: 'GO' }
       };
 
       const todos = (s) => Array.from(document.querySelectorAll(s));
@@ -824,7 +830,21 @@
         todos('[data-con-precio]').forEach((e) => { e.hidden = false; });
         todos('[data-sin-precio]').forEach((e) => { e.hidden = true; });
       }
-      todos('[data-mensaje]').forEach((a) => { a.href = CONFIG.mensajeURL; });
+
+      /* Código de origen: dice de dónde llegó la persona y qué botón tocó, por ejemplo (Ref: IG-C).
+         Va a la vista en el mensaje, no usa cookies y no guarda ni envía nada por su cuenta. */
+      const origen = () => {
+        const [, clave, pieza] = /^([a-z]{2})(?:-([a-z0-9]{1,6}))?$/.exec((new URLSearchParams(location.search).get('o') || '').toLowerCase()) || [];
+        if (Object.hasOwn(CONFIG.origenes, clave || '')) return CONFIG.origenes[clave] + (pieza ? '-' + pieza.toUpperCase() : '');
+        let sitio = '';
+        try { sitio = new URL(document.referrer).hostname; } catch { /* entró directo */ }
+        const previo = [[/(^|\.)instagram\.com$/, 'IG'], [/(^|\.)tiktok\.com$/, 'TT'], [/(^|\.)youtube\.com$/, 'YT'], [/(^|\.)facebook\.com$/, 'FB'], [/^www\.google\.[a-z.]+$/, 'GO']];
+        return (previo.find(([sitios]) => sitios.test(sitio)) || [])[1] || 'WEB';
+      };
+      const desde = origen();
+      todos('[data-mensaje]').forEach((a) => {
+        a.href = `https://wa.me/${CONFIG.whatsapp}?text=` + encodeURIComponent(`${CONFIG.mensaje} (Ref: ${desde}-${a.dataset.mensaje})`);
+      });
 
       const cabecera = document.querySelector('.cabecera');
       addEventListener('scroll', () => cabecera.classList.toggle('pegada', scrollY > 10), { passive: true });
