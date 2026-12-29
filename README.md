@@ -12,15 +12,14 @@ Al final de `index.html` está el bloque `CONFIG`:
 |---|---|
 | `suscripcionURL` | Enlace de pago o inscripción. Si queda vacío, todos los botones "Avísame cuando abra" llevan al formulario de correo de la misma página. |
 | `precio` | Texto del precio, hoy `'19.900 COP al mes'`. Si queda vacío, la tarjeta de la suscripción dice que el valor se envía por correo. |
-| `whatsapp` | Número de WhatsApp con indicativo de país. |
-| `mensaje` | Texto con el que se abre WhatsApp. Al final se añade el código de origen. |
-| `origenes` | Claves permitidas en los enlaces que compartes. |
+
+En `origen.js` están el número de WhatsApp (`whatsapp`), el texto del mensaje (`mensaje`) y las claves permitidas en los enlaces (`origenes`). Lo usan `index.html` y `consulta.html`.
 
 Otros textos que conviene revisar cuando cambien: la respuesta a "¿Tiene costo?" en las preguntas frecuentes (busca `EDITAR`) y la etiqueta "Abre en enero" de la tarjeta, que se cambia el día del lanzamiento.
 
 ## Códigos de origen
 
-Comparte la web con `?o=` y la clave del lugar donde pones el enlace. El mensaje de WhatsApp termina con ese código y la letra del botón: `C` si tocó «Agendar primera consulta» y `P` si fue el enlace de las preguntas.
+Comparte la web con `?o=` y la clave del lugar donde pones el enlace. El mensaje de WhatsApp termina con ese código y la letra del botón: `C` si tocó «Agendar primera consulta» `P` si fue el enlace de las preguntas y `U` si fue la página de consulta uno a uno.
 
 | Dónde pones el enlace | Enlace | Código que recibes |
 |---|---|---|
@@ -31,12 +30,15 @@ Comparte la web con `?o=` y la clave del lugar donde pones el enlace. El mensaje
 | Facebook | `https://psico-logia.co/?o=fb` | `FB-C` o `FB-P` |
 | Ficha de Google (botón «Sitio web») | `https://psico-logia.co/?o=gm` | `GM-C` o `GM-P` |
 | Un anuncio que lleva a la web | `https://psico-logia.co/?o=pa-a1` | `PA-A1-C` o `PA-A1-P` |
+| Anuncio de Google | `https://psico-logia.co/consulta.html?o=pa-g1` | `PA-G1-U` |
 
 Después de la clave puedes añadir un guion y hasta seis letras o números para distinguir la pieza (`ig-mapa`). No uses temas de salud en ese texto. Sin clave, la web reconoce visitas que llegan de Instagram, TikTok, YouTube, Facebook o Google cuando el navegador lo informa; el resto queda como `WEB`.
 
 ## Estructura
 
 - `index.html`: la página completa.
+- `consulta.html`: página de consulta uno a uno. Los precios también están en `index.html`: cámbialos en los dos.
+- `origen.js`: WhatsApp y códigos de origen.
 - `datos.html`: política de tratamiento de datos personales (ajusta la fecha de vigencia al día en que la publiques).
 - `assets/`: logos, foto, favicon e imagen para compartir (`og-image.jpg`).
 - `robots.txt` y `sitemap.xml`: para buscadores.

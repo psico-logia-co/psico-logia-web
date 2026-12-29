@@ -1,0 +1,597 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Psicólogo online en Colombia: consulta con David Patiño | psico.logia.co</title>
+
+  <meta name="description" content="Consulta psicológica online, uno a uno, con David Patiño, psicólogo clínico. Primera consulta de 90 minutos por 160.000 COP. Agenda por WhatsApp.">
+  <meta name="theme-color" content="#0047B3">
+  <link rel="canonical" href="https://psico-logia.co/consulta.html">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_CO">
+  <meta property="og:url" content="https://psico-logia.co/consulta.html">
+  <meta property="og:title" content="Consulta psicológica online con David Patiño">
+  <meta property="og:description" content="Empieza por una conversación de 90 minutos. Me cuentas qué está pasando y definimos juntos un primer paso.">
+  <meta property="og:image" content="https://psico-logia.co/assets/og-image.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "name": "Consulta psicológica online",
+    "serviceType": "Consulta psicológica",
+    "url": "https://psico-logia.co/consulta.html",
+    "areaServed": { "@type": "Country", "name": "Colombia" },
+    "provider": { "@type": "Person", "name": "David Patiño", "jobTitle": "Psicólogo clínico", "url": "https://psico-logia.co/" },
+    "offers": [
+      { "@type": "Offer", "name": "Primera consulta online, 90 minutos", "price": "160000", "priceCurrency": "COP" },
+      { "@type": "Offer", "name": "Sesión siguiente online, 60 minutos", "price": "130000", "priceCurrency": "COP" }
+    ]
+  }
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Jost:wght@400;500;600&family=Lora:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+
+  <style>
+    /* ===== Paleta del manual de marca =====
+       Principales: azul, naranja, blanco. Apoyo: azul noche (reemplaza al negro) y tonos fríos de azul.
+       El naranja se reserva para dos momentos: la declaración del inicio y la etiqueta de la suscripción. */
+    :root {
+      --azul: #0047B3;
+      --azul-hover: #003A93;
+      --naranja: #C2730C;
+      --naranja-prof: #9B5C0A;
+      --blanco: #FFFFFF;
+      --noche: #001C48;
+      --suave: #4A5878;
+      --azul-claro: #D6E0F3;
+      --azul-niebla: #E6EDF7;
+      --fondo-suave: #F2F6FC;
+      --linea: #D3DCEA;
+      --titulos: 'Jost', 'Futura', Arial, sans-serif;
+      --textos: 'Lora', Georgia, serif;
+      --ancho: 1120px;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; scroll-padding-top: 88px; -webkit-text-size-adjust: 100%; }
+
+    body {
+      font-family: var(--textos);
+      font-size: 1.0625rem;
+      line-height: 1.72;
+      background: var(--blanco);
+      color: var(--noche);
+      -webkit-font-smoothing: antialiased;
+      overflow-x: clip;
+    }
+
+    img { max-width: 100%; }
+    .oculto { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+    h1, h2, h3 { font-family: var(--titulos); color: var(--noche); font-weight: 500; letter-spacing: -0.02em; }
+    a { color: inherit; }
+    a:focus-visible, summary:focus-visible, button:focus-visible {
+      outline: 3px solid var(--naranja);
+      outline-offset: 3px;
+      border-radius: 6px;
+    }
+
+    .saltar {
+      position: absolute; left: 1rem; top: -4rem; z-index: 100;
+      background: var(--noche); color: var(--blanco);
+      font-family: var(--titulos); padding: .6rem 1rem; border-radius: 10px;
+    }
+    .saltar:focus { top: 1rem; }
+
+    /* ---------- Estructura ---------- */
+    .wrap { max-width: var(--ancho); margin: 0 auto; padding-inline: 5%; }
+    .s { padding-block: 6rem; }
+    .s--suave { background: var(--fondo-suave); }
+
+    .titulo { font-size: clamp(1.95rem, 3.8vw, 2.8rem); line-height: 1.1; margin-bottom: 1rem; }
+    .bajada { color: var(--suave); font-size: 1.08rem; max-width: 36rem; }
+
+    /* ---------- Botones ---------- */
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center;
+      font-family: var(--titulos); font-weight: 600; font-size: 1.05rem; line-height: 1.2;
+      background: var(--azul); color: var(--blanco);
+      padding: 1rem 1.9rem; border-radius: 999px; text-decoration: none; border: 2px solid var(--azul);
+      transition: background-color .2s ease, border-color .2s ease, transform .2s ease;
+    }
+    .btn:hover { background: var(--azul-hover); border-color: var(--azul-hover); transform: translateY(-2px); }
+    .btn--claro { background: var(--blanco); color: var(--azul); border-color: var(--blanco); }
+    .btn--claro:hover { background: var(--azul-niebla); border-color: var(--azul-niebla); }
+    .btn--borde { background: transparent; color: var(--azul); border-color: var(--azul-claro); }
+    .btn--borde:hover { background: var(--azul-niebla); border-color: var(--azul); }
+    .btn--lleno { width: 100%; }
+
+    .enlace {
+      font-family: var(--titulos); font-weight: 500; font-size: 1.02rem;
+      color: var(--azul); text-decoration: none;
+      border-bottom: 2px solid var(--azul-claro); padding-bottom: 2px;
+      transition: border-color .2s;
+    }
+    .enlace:hover { border-color: var(--azul); }
+
+    .ico { width: 1.15em; height: 1.15em; flex-shrink: 0; }
+
+    /* ---------- Cabecera ---------- */
+    .cabecera {
+      position: sticky; top: 0; z-index: 50;
+      background: rgba(255, 255, 255, .93);
+      backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px);
+      border-bottom: 1px solid transparent; transition: border-color .3s ease;
+    }
+    .cabecera.pegada { border-bottom-color: var(--linea); }
+    .cabecera__in { max-width: var(--ancho); margin: 0 auto; padding: .7rem 5%; display: flex; justify-content: space-between; align-items: center; gap: 1.5rem; }
+    .marca img { height: 58px; width: auto; display: block; }
+    .menu { display: flex; align-items: center; gap: 1.9rem; font-family: var(--titulos); }
+    .menu a:not(.btn) { font-size: .96rem; font-weight: 500; color: var(--suave); text-decoration: none; transition: color .2s; }
+    .menu a:not(.btn):hover { color: var(--azul); }
+    .menu .btn { padding: .6rem 1.3rem; font-size: .96rem; }
+
+    /* ---------- Inicio ---------- */
+    .inicio { padding-block: 4rem 5.5rem; }
+    .redes-barra + .inicio { padding-top: 2.5rem; }
+    .inicio__grid { display: grid; grid-template-columns: 1.2fr .8fr; gap: 4.5rem; align-items: center; }
+
+    .inicio h1 {
+      font-size: clamp(2.45rem, 5.4vw, 4.15rem);
+      line-height: 1.03; letter-spacing: -0.03em;
+      margin-bottom: 1.5rem;
+    }
+    .inicio__sub { font-size: 1.12rem; color: var(--suave); max-width: 35rem; margin-bottom: 1.75rem; }
+
+    /* La declaración de posicionamiento: el bloque naranja protagonista (azul noche sobre naranja, 4,6:1) */
+    .declaracion {
+      background: var(--naranja); color: var(--noche);
+      border-radius: 20px; padding: 1.3rem 1.5rem; margin-bottom: 2rem; max-width: 35rem;
+    }
+    .declaracion strong { display: block; font-family: var(--titulos); font-size: 1.28rem; font-weight: 600; line-height: 1.2; margin-bottom: .35rem; }
+    .declaracion p { font-size: .98rem; line-height: 1.55; }
+
+    .acciones { display: flex; flex-wrap: wrap; gap: .9rem 1.25rem; align-items: center; }
+
+    .prueba { margin-top: 1.75rem; display: flex; flex-wrap: wrap; gap: .5rem 1.6rem; list-style: none; font-family: var(--titulos); font-size: .95rem; color: var(--suave); }
+    .prueba li { display: flex; align-items: center; gap: .45rem; }
+    .prueba li:not(.prueba__ig)::before { content: ""; width: 7px; height: 7px; border-radius: 50%; background: var(--azul); }
+    .prueba__ig a { display: inline-flex; align-items: center; gap: .45rem; text-decoration: none; color: var(--noche); font-weight: 500; }
+    .prueba__ig a:hover { color: var(--azul); }
+    .prueba__ig .ico { color: var(--azul); }
+
+    /* Video sobre el círculo de marca: el gesto principal de la página */
+    .video { position: relative; display: flex; justify-content: center; align-items: center; }
+    .video::before {
+      content: ""; position: absolute; width: 122%; aspect-ratio: 1; border-radius: 50%;
+      background: var(--azul); z-index: 0;
+    }
+    .video__marco {
+      position: relative; z-index: 1; width: 100%; max-width: 290px; aspect-ratio: 9 / 16;
+      border-radius: 24px; overflow: hidden; background: var(--noche); border: 6px solid var(--blanco);
+    }
+    .video__marco iframe { width: 100%; height: 100%; border: 0; display: block; }
+
+    /* Una sola secuencia de entrada, solo en el inicio */
+    @keyframes entra { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: none; } }
+    .inicio__texto > * { animation: entra .7s cubic-bezier(.2, .7, .2, 1) both; }
+    .inicio__texto > :nth-child(2) { animation-delay: .07s; }
+    .inicio__texto > :nth-child(3) { animation-delay: .14s; }
+    .inicio__texto > :nth-child(4) { animation-delay: .21s; }
+    .inicio__texto > :nth-child(5) { animation-delay: .28s; }
+    .video { animation: entra .9s .2s cubic-bezier(.2, .7, .2, 1) both; }
+
+    /* ---------- Para quién ---------- */
+    .para { display: grid; grid-template-columns: .85fr 1.15fr; gap: 5rem; align-items: start; }
+    .para__cabeza { position: sticky; top: 7rem; }
+    .lista-titulo { font-size: 1.25rem; margin-bottom: 1.1rem; }
+    .lista { list-style: none; display: grid; gap: 0; }
+    .lista li { position: relative; padding: 1rem 0 1rem 2.4rem; border-top: 1px solid var(--linea); color: var(--noche); }
+    .lista li:last-child { border-bottom: 1px solid var(--linea); }
+    .lista li::before {
+      position: absolute; left: 0; top: 1.15rem; width: 1.4rem; height: 1.4rem; border-radius: 50%;
+      display: grid; place-items: center; font-family: var(--titulos); font-weight: 600; line-height: 1;
+    }
+    .lista--si li::before { content: "✓"; background: var(--azul); color: var(--blanco); font-size: .8rem; }
+    .lista--no { margin-top: 0; }
+    .lista--no li { color: var(--suave); font-size: .98rem; }
+    .lista--no li::before { content: "×"; background: var(--azul-niebla); color: var(--noche); font-size: 1rem; }
+    .lista-bloque + .lista-bloque { margin-top: 3rem; }
+
+    /* ---------- Suscripción: el bloque principal ---------- */
+    .sub { background: var(--azul); color: var(--blanco); }
+    .sub h2, .sub h3 { color: var(--blanco); }
+    .sub__grid { display: grid; grid-template-columns: 1.1fr .9fr; gap: 4.5rem; align-items: center; }
+    .sub__lead { font-size: 1.1rem; color: var(--blanco); opacity: .93; max-width: 34rem; margin-bottom: 2rem; }
+    .incluye { list-style: none; display: grid; gap: .95rem; }
+    .incluye li { position: relative; padding-left: 2.2rem; color: var(--blanco); }
+    .incluye li::before {
+      content: "✓"; position: absolute; left: 0; top: .2rem; width: 1.35rem; height: 1.35rem; border-radius: 50%;
+      background: var(--blanco); color: var(--azul);
+      display: grid; place-items: center; font-family: var(--titulos); font-weight: 600; font-size: .78rem; line-height: 1;
+    }
+
+    .plan { background: var(--blanco); color: var(--noche); border-radius: 28px; padding: 2.4rem; }
+    .plan__etiqueta {
+      display: inline-block; background: var(--naranja); color: var(--noche);
+      font-family: var(--titulos); font-weight: 600; font-size: .92rem; line-height: 1;
+      padding: .5rem .95rem; border-radius: 999px; margin-bottom: 1.25rem;
+    }
+    .plan h3 { color: var(--noche); font-size: 1.7rem; line-height: 1.15; margin-bottom: .9rem; }
+    .plan__precio { font-family: var(--titulos); font-weight: 600; font-size: 2.6rem; line-height: 1.1; letter-spacing: -0.02em; margin-bottom: 1.4rem; }
+    .plan__sin-precio { color: var(--suave); margin-bottom: 1.5rem; }
+    .plan__nota { margin-top: 1.1rem; font-size: .88rem; line-height: 1.55; color: var(--suave); }
+
+    .pasos { list-style: none; display: grid; grid-template-columns: repeat(3, 1fr); gap: 2rem; margin-top: 4.5rem; padding-top: 2.5rem; border-top: 1px solid rgba(255, 255, 255, .28); }
+    .paso { display: grid; grid-template-columns: auto 1fr; gap: .2rem 1rem; align-items: start; }
+    .paso__n { grid-row: span 2; width: 2.4rem; height: 2.4rem; border-radius: 50%; border: 2px solid var(--azul-claro); display: grid; place-items: center; font-family: var(--titulos); font-weight: 600; color: var(--blanco); }
+    .paso h3 { font-size: 1.12rem; font-weight: 500; line-height: 1.3; }
+    .paso p { font-size: .93rem; line-height: 1.55; color: var(--azul-claro); }
+
+    /* ---------- Sobre mí ---------- */
+    .sobre { display: grid; grid-template-columns: 300px 1fr; gap: 4.5rem; align-items: center; }
+    .sobre__foto {
+      width: 300px; aspect-ratio: 1; border-radius: 50%; overflow: hidden;
+      border: 8px solid var(--azul); background: var(--azul-claro);
+    }
+    .sobre__foto img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 28%; display: block; }
+    .sobre h2 { margin-bottom: 1.2rem; }
+    .sobre p { color: var(--suave); max-width: 38rem; margin-bottom: 1rem; }
+    .sobre p strong { color: var(--noche); font-weight: 500; }
+    .formacion { list-style: none; display: grid; gap: .35rem; margin: 1.4rem 0 0; font-family: var(--titulos); font-size: .98rem; }
+    .formacion li { padding-left: 1.1rem; position: relative; color: var(--noche); }
+    .formacion li::before { content: ""; position: absolute; left: 0; top: .62em; width: 6px; height: 6px; border-radius: 50%; background: var(--azul); }
+
+    /* ---------- Preguntas ---------- */
+    .preguntas { display: grid; grid-template-columns: .8fr 1.2fr; gap: 5rem; align-items: start; }
+    .preguntas__cabeza { position: sticky; top: 7rem; }
+    .faq { display: grid; gap: .75rem; }
+    .faq details { background: var(--blanco); border-radius: 18px; padding: 0 1.5rem; border: 2px solid transparent; transition: border-color .2s; }
+    .faq details[open] { border-color: var(--azul-claro); }
+    .faq summary {
+      list-style: none; cursor: pointer; padding: 1.15rem 0;
+      font-family: var(--titulos); font-weight: 500; font-size: 1.1rem; line-height: 1.35; color: var(--noche);
+      display: flex; justify-content: space-between; align-items: center; gap: 1rem;
+    }
+    .faq summary::-webkit-details-marker { display: none; }
+    .faq summary::after {
+      content: "+"; flex-shrink: 0; width: 30px; height: 30px; border-radius: 50%;
+      background: var(--azul-niebla); color: var(--azul);
+      display: grid; place-items: center; font-size: 1.2rem; line-height: 1;
+      transition: transform .25s ease, background-color .25s ease, color .25s ease;
+    }
+    .faq details[open] summary::after { transform: rotate(45deg); background: var(--azul); color: var(--blanco); }
+    .faq details p { padding-bottom: 1.3rem; font-size: 1rem; color: var(--suave); line-height: 1.7; }
+
+    /* ---------- Registro ---------- */
+    .registro { max-width: 760px; margin: 0 auto; text-align: center; }
+    .registro__caja { background: var(--blanco); border: 2px solid var(--linea); border-radius: 32px; padding: 3rem 1.5rem 2rem; }
+    .registro .bajada { margin-inline: auto; }
+    .formulario { margin-top: 1.5rem; display: flex; justify-content: center; }
+    .formulario iframe { width: 100%; max-width: 600px; height: 560px; border: 0; }
+    .privacidad { font-size: .82rem; line-height: 1.55; color: var(--suave); margin: 1rem auto 0; max-width: 540px; }
+
+    .cuidado {
+      max-width: 760px; margin: 2rem auto 0; padding: 1.25rem 1.5rem; border-radius: 18px;
+      background: var(--azul-niebla); border-left: 6px solid var(--azul); font-size: .92rem; line-height: 1.65; color: var(--noche); text-align: left;
+    }
+    .cuidado strong { font-family: var(--titulos); font-weight: 600; }
+
+    /* ---------- Pie ---------- */
+    .pie { background: var(--noche); color: var(--blanco); padding: 3.5rem 0; }
+    .pie__in { display: grid; grid-template-columns: auto 1fr auto; gap: 2.5rem; align-items: center; }
+    .pie img { height: 58px; width: auto; display: block; }
+    .pie nav { display: flex; flex-wrap: wrap; gap: .5rem 1.6rem; justify-content: center; font-family: var(--titulos); font-size: .95rem; }
+    .pie a { color: var(--blanco); text-decoration: none; opacity: .9; }
+    .pie a:hover { opacity: 1; text-decoration: underline; text-underline-offset: 4px; }
+    .pie__texto { font-family: var(--titulos); font-size: .9rem; text-align: right; opacity: .85; line-height: 1.5; }
+
+    /* ---------- Barra de suscripción en móvil ---------- */
+    .barra {
+      display: none; position: fixed; left: 0; right: 0; bottom: 0; z-index: 60;
+      padding: .7rem 5% calc(.7rem + env(safe-area-inset-bottom));
+      background: rgba(255, 255, 255, .96); border-top: 1px solid var(--linea);
+      backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px);
+      transform: translateY(110%); transition: transform .3s ease;
+    }
+    .barra.activa { transform: none; }
+
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      .inicio__texto > *, .video { animation: none; }
+      .btn, .barra, .faq summary::after { transition: none; }
+    }
+
+    /* ---------- Adaptación ---------- */
+    @media (max-width: 960px) {
+      .s { padding-block: 4.5rem; }
+      .inicio__grid { gap: 3.5rem; }
+      .para, .preguntas, .redes, .sub__grid { grid-template-columns: 1fr; gap: 2.5rem; }
+      .para__cabeza, .preguntas__cabeza { position: static; }
+      .etapas { grid-template-columns: repeat(2, 1fr); row-gap: 3rem; }
+      .etapa:nth-child(even)::after { display: none; }
+      .sobre { grid-template-columns: 1fr; text-align: center; gap: 2rem; justify-items: center; }
+      .sobre__foto { width: 220px; }
+      .sobre p { margin-inline: auto; }
+      .formacion { justify-items: start; text-align: left; }
+      .consulta { grid-template-columns: 1fr; padding: 2.4rem 1.75rem; gap: 1.75rem; }
+      .pasos { grid-template-columns: 1fr; gap: 1.5rem; margin-top: 3rem; }
+      .pie__in { grid-template-columns: 1fr; justify-items: center; text-align: center; gap: 1.5rem; }
+      .pie__texto { text-align: center; }
+    }
+
+    @media (max-width: 768px) {
+      body { font-size: 1.02rem; }
+      .pie { padding-bottom: 7.5rem; }
+      .menu a:not(.btn) { display: none; }
+      .marca img { height: 50px; }
+      .inicio { padding-block: 2.25rem 4rem; }
+      .redes-barra + .inicio { padding-top: 1.5rem; }
+      .inicio__grid { grid-template-columns: 1fr; text-align: center; }
+      .inicio__sub, .declaracion { margin-inline: auto; }
+      .declaracion { text-align: left; }
+      .acciones, .prueba { justify-content: center; }
+      .prueba__ig { flex-basis: 100%; justify-content: center; }
+      .inicio h1 { font-size: clamp(2.15rem, 9.4vw, 2.6rem); margin-bottom: 1.1rem; }
+      .inicio__sub { font-size: 1.04rem; margin-bottom: 1.4rem; }
+      .declaracion { margin-bottom: 1.5rem; }
+      .video__marco { max-width: 232px; }
+      .video::before { width: 100%; max-width: 340px; }
+      .etapas { grid-template-columns: 1fr; row-gap: 2.25rem; }
+      .etapa { display: grid; grid-template-columns: 56px 1fr; column-gap: 1.25rem; }
+      .etapa__n { grid-row: span 2; margin-bottom: 0; }
+      .etapa:not(:last-child)::after, .etapa:nth-child(even):not(:last-child)::after {
+        display: block; top: 62px; left: 27px; width: 2px; height: calc(100% + 2.25rem - 68px);
+      }
+      .plan { padding: 1.75rem 1.4rem; }
+      .perfil { padding: 1.6rem 1.25rem; }
+      .perfil__cifras { gap: 1.5rem; }
+      .formulario iframe { height: 600px; }
+      .barra { display: block; }
+    }
+
+    /* ---------- Solo en esta página ---------- */
+    .retrato { position: relative; display: flex; justify-content: center; }
+    .retrato img { display: block; width: 100%; max-width: 390px; height: auto; aspect-ratio: 1; object-fit: cover; object-position: 50% 30%; border-radius: 50%; border: 14px solid var(--azul); animation: entra .9s .2s cubic-bezier(.2, .7, .2, 1) both; }
+    .temas-linea { margin-top: 1.4rem; color: var(--suave); }
+    .orden { list-style: none; display: grid; }
+    .orden li { display: grid; grid-template-columns: 56px 1fr; gap: .3rem 1.4rem; padding: 1.6rem 0; border-top: 1px solid var(--linea); }
+    .orden li:last-child { border-bottom: 1px solid var(--linea); }
+    .orden__n { grid-row: span 2; width: 48px; height: 48px; border-radius: 50%; background: var(--azul); color: var(--blanco); display: grid; place-items: center; font-family: var(--titulos); font-size: 1.2rem; font-weight: 600; }
+    .orden h3 { font-size: 1.22rem; line-height: 1.3; }
+    .orden p { color: var(--suave); }
+    .tarifas { display: grid; gap: 1.6rem; margin-bottom: 1.8rem; }
+    .tarifas div + div { border-top: 1px solid var(--linea); padding-top: 1.6rem; }
+    .tarifas dt { font-family: var(--titulos); font-weight: 500; font-size: 1.12rem; }
+    .tarifas .cuanto { font-family: var(--titulos); font-weight: 600; font-size: 2.1rem; line-height: 1.15; letter-spacing: -0.02em; }
+    .tarifas .tiempo { color: var(--suave); }
+    @media (max-width: 768px) {
+      .retrato { order: -1; }
+      .retrato img { max-width: 160px; border-width: 8px; }
+      .orden li { grid-template-columns: 48px 1fr; column-gap: 1.1rem; }
+      #sobre-mi .preguntas { gap: .75rem; }
+    }
+    @media (prefers-reduced-motion: reduce) { .retrato img { animation: none; } }
+  </style>
+</head>
+<body>
+  <a class="saltar" href="#contenido">Ir al contenido</a>
+
+  <header class="cabecera">
+    <div class="cabecera__in">
+      <a href="./" class="marca" data-lleva-origen><img src="assets/logo-negro.png" alt="psico.logia.co, inicio" width="77" height="58"></a>
+      <nav class="menu" aria-label="Principal">
+        <a href="#como-es">Cómo es</a>
+        <a href="#valor">Valor</a>
+        <a href="#sobre-mi">Sobre mí</a>
+        <a href="#preguntas">Preguntas</a>
+        <a href="https://wa.me/573007341125?text=Hola%2C%20David.%20Quiero%20agendar%20una%20primera%20consulta%20online.%20%C2%BFQu%C3%A9%20horarios%20tienes%3F%20(Ref%3A%20WEB-U)" class="btn" target="_blank" rel="noopener" data-mensaje="U">Agendar</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenido">
+
+    <section class="wrap inicio">
+      <div class="inicio__grid">
+        <div class="inicio__texto">
+          <h1>Empieza por una conversación de 90&nbsp;minutos.</h1>
+          <p class="inicio__sub">Soy David Patiño, psicólogo clínico. Atiendo consulta psicológica online, uno a uno y por videollamada, en toda Colombia. Me cuentas qué está pasando y definimos juntos un primer paso.</p>
+
+          <div class="declaracion">
+            <strong>No todo lo que duele es un trastorno. Y lo que duele se lleva entre varios.</strong>
+            <p>Para venir no necesitas un diagnóstico. Basta con que pese y quieras hacer algo con eso.</p>
+          </div>
+
+          <div class="acciones" id="acciones-inicio">
+            <a href="https://wa.me/573007341125?text=Hola%2C%20David.%20Quiero%20agendar%20una%20primera%20consulta%20online.%20%C2%BFQu%C3%A9%20horarios%20tienes%3F%20(Ref%3A%20WEB-U)" class="btn" target="_blank" rel="noopener" data-mensaje="U">Agendar primera consulta</a>
+            <a href="#como-es" class="enlace">Ver cómo es</a>
+          </div>
+
+          <ul class="prueba">
+            <li>Primera consulta: 160.000 COP</li>
+            <li>Por videollamada</li>
+          </ul>
+        </div>
+
+        <div class="retrato"><img src="assets/david.jpg" alt="David Patiño, psicólogo clínico" width="640" height="800"></div>
+      </div>
+    </section>
+
+    <section class="s s--suave">
+      <div class="wrap para">
+        <div class="para__cabeza">
+          <h2 class="titulo">¿Con quién lo estás llevando?</h2>
+          <p class="bajada">A veces ya hay alguien que escucha y aun así hace falta otro espacio.</p>
+          <p class="temas-linea">Acompaño ansiedad, estrés, culpa, soledad, separaciones, transiciones vitales y dificultades con el sueño o con el sentido de vida.</p>
+        </div>
+        <div>
+          <div class="lista-bloque">
+            <h3 class="lista-titulo">Puede servirte si</h3>
+            <ul class="lista lista--si">
+              <li>Respondes «todo bien» y te acuestas repasando la conversación de la mañana.</li>
+              <li>Terminaste una relación y todavía le guardas su lado de la cama.</li>
+              <li>Por fin tienes una tarde libre y lo primero que aparece es la culpa.</li>
+              <li>Cambiaste de ciudad, de trabajo o de etapa, y aún no te ubicas.</li>
+              <li>Hay algo que llevas meses sin contarle a nadie.</li>
+            </ul>
+          </div>
+          <div class="lista-bloque">
+            <h3 class="lista-titulo">Te conviene otra ayuda si</h3>
+            <ul class="lista lista--no">
+              <li>Estás en una crisis o en peligro ahora mismo (mira el aviso al final).</li>
+              <li>Buscas una valoración para medicación: eso lo hace psiquiatría.</li>
+              <li>Quieres que alguien te garantice un resultado.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="s" id="como-es">
+      <div class="wrap para">
+        <div class="para__cabeza">
+          <h2 class="titulo">Cómo es la primera consulta</h2>
+          <p class="bajada">Desde el primer mensaje hasta que decides si quieres continuar.</p>
+        </div>
+        <ol class="orden">
+          <li><span class="orden__n" aria-hidden="true">1</span><h3>Me escribes por WhatsApp</h3><p>Con tu nombre y tu disponibilidad basta. Te envío horarios, valor y medios de pago.</p></li>
+          <li><span class="orden__n" aria-hidden="true">2</span><h3>Agendamos la videollamada</h3><p>Un día antes te llegan el enlace y el consentimiento informado. Solo necesitas buena conexión y un lugar donde puedas hablar con tranquilidad.</p></li>
+          <li><span class="orden__n" aria-hidden="true">3</span><h3>Hablamos 90 minutos</h3><p>De lo que te trae, de lo que has intentado y de lo que te importa. Cuentas hasta donde quieras, y no hace falta llegar con todo claro.</p></li>
+          <li><span class="orden__n" aria-hidden="true">4</span><h3>Decides si seguimos</h3><p>Al final te digo cómo lo veo y te propongo una forma de trabajar. Si creo que te sirve más otro profesional, también te lo digo.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="s sub" id="valor">
+      <div class="wrap sub__grid">
+        <div>
+          <h2 class="titulo">Cuánto cuesta</h2>
+          <p class="sub__lead">La primera consulta es más larga para que alcancemos a mirar tu situación con calma y salgas con un primer paso.</p>
+          <ul class="incluye">
+            <li>Pagas sesión a sesión.</li>
+            <li>Al final de la primera decides si continúas.</li>
+            <li>Entre sesiones te llevas ejercicios concretos para practicar.</li>
+          </ul>
+        </div>
+        <div class="plan">
+          <dl class="tarifas">
+            <div>
+              <dt>Primera consulta</dt>
+              <dd class="cuanto">160.000 COP</dd>
+              <dd class="tiempo">90 minutos, online</dd>
+            </div>
+            <div>
+              <dt>Sesiones siguientes</dt>
+              <dd class="cuanto">130.000 COP</dd>
+              <dd class="tiempo">60 minutos, online</dd>
+            </div>
+          </dl>
+          <a href="https://wa.me/573007341125?text=Hola%2C%20David.%20Quiero%20agendar%20una%20primera%20consulta%20online.%20%C2%BFQu%C3%A9%20horarios%20tienes%3F%20(Ref%3A%20WEB-U)" class="btn btn--lleno" target="_blank" rel="noopener" data-mensaje="U">Agendar primera consulta</a>
+          <p class="plan__nota">Al tocar el botón se abre WhatsApp con un mensaje escrito. Puedes cambiarlo antes de enviarlo.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="s" id="sobre-mi">
+      <div class="wrap preguntas">
+        <h2 class="titulo">Quién te atiende</h2>
+        <div>
+          <p>Trabajo con terapias de tercera generación, en especial con ACT. Me interesa que entiendas por qué haces lo que haces y qué puedes hacer distinto, con ejemplos cotidianos y desde la evidencia. Conmigo no vas a encontrar rituales ni promesas de transformación.</p>
+          <ul class="formacion">
+            <li>Psicólogo de la Universidad de Antioquia.</li>
+            <li>Máster en Terapias de Tercera Generación, Universidad de Almería (España).</li>
+            <li>Formación continua en ACT.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="s s--suave" id="preguntas">
+      <div class="wrap preguntas">
+        <div class="preguntas__cabeza">
+          <h2 class="titulo">Antes de escribirme</h2>
+          <p class="bajada">Si te queda otra duda, pregúntamela por WhatsApp. Escribir no te compromete a agendar.</p>
+        </div>
+        <div class="faq">
+          <details>
+            <summary>¿Necesito un diagnóstico para pedir la consulta?</summary>
+            <p>No. Muchas veces lo que duele es parte de la vida: una ruptura, un duelo, un año difícil. Si pesa y quieres hacer algo con eso, podemos hablar.</p>
+          </details>
+          <details>
+            <summary>¿Cuántas sesiones voy a necesitar?</summary>
+            <p>Depende de lo que traigas, y por una página no te lo puedo decir. Al final de la primera consulta te propongo una frecuencia y vamos revisando juntos si está sirviendo.</p>
+          </details>
+          <details>
+            <summary>¿Es confidencial?</summary>
+            <p>Sí. La confidencialidad tiene unos límites que fija la ley, y te los explico al comenzar.</p>
+          </details>
+          <details>
+            <summary>¿Cómo es trabajar con ACT?</summary>
+            <p>La Terapia de Aceptación y Compromiso es una terapia de tercera generación con respaldo científico. Miramos qué haces cuando algo duele, de qué te ha servido y qué te ha costado. Desde ahí practicamos formas de volver a lo que te importa, con ejercicios concretos entre sesiones.</p>
+          </details>
+          <details>
+            <summary>¿Cómo se paga?</summary>
+            <p>Antes de cada sesión. Te envío los medios de pago por WhatsApp cuando agendamos.</p>
+          </details>
+          <details>
+            <summary>¿Y si no puedo asistir?</summary>
+            <p>Escríbeme con 24 horas de anticipación y buscamos otro horario.</p>
+          </details>
+        </div>
+      </div>
+      <div class="wrap">
+        <aside class="cuidado" role="note">
+          <strong>Si estás en una crisis o sientes que no puedes mantenerte a salvo,</strong> esta consulta no es el recurso adecuado en este momento. En Colombia puedes llamar gratis a la Línea 106, las 24 horas, o en Medellín a la Línea Amiga, 604 444 4448. En una emergencia, marca 123.
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pie">
+    <div class="wrap pie__in">
+      <img src="assets/logo-blanco.png" alt="psico.logia.co" width="77" height="58" loading="lazy">
+      <nav aria-label="Pie de página">
+        <a href="./" data-lleva-origen>Inicio</a>
+        <a href="./#programa" data-lleva-origen>Programa «Deja de luchar»</a>
+        <a href="https://www.instagram.com/psico.logia.co/" target="_blank" rel="noopener">Instagram</a>
+        <a href="datos.html" target="_blank" rel="noopener">Datos personales</a>
+      </nav>
+      <div class="pie__texto">
+        <p>David Patiño, psicólogo clínico</p>
+        <p>© <span id="anio">2026</span> psico.logia.co</p>
+      </div>
+    </div>
+  </footer>
+
+  <div class="barra" id="barra">
+    <a href="https://wa.me/573007341125?text=Hola%2C%20David.%20Quiero%20agendar%20una%20primera%20consulta%20online.%20%C2%BFQu%C3%A9%20horarios%20tienes%3F%20(Ref%3A%20WEB-U)" class="btn btn--lleno" target="_blank" rel="noopener" data-mensaje="U">Agendar primera consulta</a>
+  </div>
+
+  <script src="origen.js"></script>
+  <script>
+    (() => {
+      const cabecera = document.querySelector('.cabecera');
+      const barra = document.getElementById('barra');
+      const visibles = new Set();
+      const pinta = () => {
+        cabecera.classList.toggle('pegada', scrollY > 10);
+        barra.classList.toggle('activa', visibles.size === 0 && scrollY > 200);
+      };
+      const io = new IntersectionObserver((entradas) => {
+        entradas.forEach((e) => { e.isIntersecting ? visibles.add(e.target) : visibles.delete(e.target); });
+        pinta();
+      });
+      ['#acciones-inicio', '#valor .plan', '.pie'].forEach((s) => io.observe(document.querySelector(s)));
+      addEventListener('scroll', pinta, { passive: true });
+      document.getElementById('anio').textContent = new Date().getFullYear();
+    })();
+  </script>
+</body>
+</html>
